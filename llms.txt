@@ -13,12 +13,15 @@
 - Law firm
 
 ## Guides
-- [Personal injury attorney in San Antonio](https://local-business-guides.github.io/jre-injury-law-san-antonio/personal-injury-attorney-in-san-antonio/): Need a personal injury attorney in San Antonio? Get help with injury claims and insurance calls from JRE Injury Law. Call to discuss your case.
 - [18 wheeler accidents San Antonio legal help](https://local-business-guides.github.io/jre-injury-law-san-antonio/18-wheeler-accidents-san-antonio/): After 18 wheeler accidents San Antonio, get help with injury and vehicle claims from JRE Injury Law. Call today to talk through your next step.
+- [Personal injury attorney in San Antonio](https://local-business-guides.github.io/jre-injury-law-san-antonio/personal-injury-attorney-in-san-antonio/): Need a personal injury attorney in San Antonio? Get help with injury claims and insurance calls from JRE Injury Law. Call to discuss your case.
 - [Personal injury attorneys in San Antonio](https://local-business-guides.github.io/jre-injury-law-san-antonio/personal-injury-attorneys-in-san-antonio/): Need help with an injury claim? Personal injury attorneys in San Antonio at JRE Injury Law can manage claim details. Call to discuss your case today.
 - [Motorcycle crash injuries San Antonio](https://local-business-guides.github.io/jre-injury-law-san-antonio/motorcycle-crash-injuries-san-antonio/): Motorcycle crash injuries San Antonio can affect care and bike claims. JRE Injury Law helps handle the details. Call today to discuss your case.
 - [Legal help for riders hurt in San Antonio](https://local-business-guides.github.io/jre-injury-law-san-antonio/riders-hurt-in-san-antonio/): Riders hurt in San Antonio can get help with an injury claim, insurance calls and care coordination. Call JRE Injury Law today for a free first consultation.
 - [Help with e-scooter rental accidents San Antonio](https://local-business-guides.github.io/jre-injury-law-san-antonio/e-scooter-rental-accidents-san-antonio/): E-scooter rental accidents San Antonio riders face can raise claim and insurance questions. Get a free first consultation with JRE Injury Law, call today.
+
+## Newsroom
+- [San Antonio Drivers Can Hear JRE Injury Law’s New 18 Wheeler Crash Guide](https://local-business-guides.github.io/jre-injury-law-san-antonio/news/2026-12-08-san-antonio-drivers-can-hear-jre-injury-law-s-new/): JRE Injury Law has released a San Antonio 18 wheeler accident guide, a podcast episode and an audio version on SoundCloud. (2026-12-08)
 
 ## Pages
 - [Personal Injury Attorney in San Antonio, Texas](https://local-business-guides.github.io/jre-injury-law-san-antonio/): Get help with the insurance and injury claims while you focus on your health in San Antonio. Call +1210-272-0101.
@@ -27,4 +30,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/jre-injury-law-san-antonio/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/jre-injury-law-san-antonio/news/rss.xml)
 - [Main resource site](https://jre-injury-law-san-antonio.localwebsites.chatgpt.site)

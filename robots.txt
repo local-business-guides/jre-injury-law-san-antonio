@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/jre-injury-law-san-antonio/sitemap.xml
+Sitemap: https://local-business-guides.github.io/jre-injury-law-san-antonio/news-sitemap.xml
